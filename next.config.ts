@@ -19,6 +19,13 @@ const nextConfig: NextConfig = {
         destination: "https://www.infinitycontabilidade.net/:path*",
         permanent: true,
       },
+      // Página retirada do ar em 17/12/2026. O redirecionamento evita link
+      // quebrado para quem já tinha o endereço.
+      {
+        source: "/pericia-contabil",
+        destination: "/",
+        permanent: false,
+      },
     ];
   },
   async headers() {

@@ -7,11 +7,6 @@ import { cn } from "@/lib/utils";
 
 export const CALCULATORS = [
   {
-    label: "Custo para abrir CNPJ",
-    description: "Estime o custo de abertura da sua empresa",
-    href: "/calculadora-de-custo-para-tirar-cnpj",
-  },
-  {
     label: "CLT vs PJ",
     description: "Compare seu salário como CLT e como PJ",
     href: "/calculadora-clt-pj",

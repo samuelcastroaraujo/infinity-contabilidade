@@ -16,14 +16,6 @@ const FAQS = [
     a: "O valor da mensalidade contábil varia de acordo com o regime tributário, o volume de notas fiscais e o número de funcionários da empresa. Fale com um dos nossos especialistas para receber uma proposta personalizada para o seu negócio.",
   },
   {
-    q: "Como abrir uma empresa em Anápolis-GO?",
-    a: "O processo envolve definir a natureza jurídica, o regime tributário e registrar o CNPJ junto aos órgãos competentes. A Infinity Contabilidade orienta todo esse processo para empreendedores de Anápolis e região, cuidando da parte contábil e fiscal da abertura.",
-  },
-  {
-    q: "Preciso de contador para abrir um MEI em Anápolis?",
-    a: "A abertura do MEI pode ser feita diretamente pelo empreendedor, mas contar com um contador ajuda a evitar erros no enquadramento e a planejar a migração para microempresa quando o faturamento crescer.",
-  },
-  {
     q: "A Infinity Contabilidade atende empresas de outras cidades e estados?",
     a: "Sim. Temos atendimento presencial em Anápolis/GO e atendimento 100% digital para empresas em todo o território nacional.",
   },

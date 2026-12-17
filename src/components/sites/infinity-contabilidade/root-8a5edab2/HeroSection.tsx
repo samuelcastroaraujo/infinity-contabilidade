@@ -24,8 +24,8 @@ export function HeroSection() {
             Uma infinidade de soluções contábeis.
           </p>
           <p className="mt-3 max-w-lg text-white/80">
-            Deixe a burocracia com a gente. Resolvemos tudo, desde a abertura
-            do CNPJ até o dia a dia da sua contabilidade.
+            Deixe a burocracia com a gente. Cuidamos do contábil, do fiscal e
+            da folha para você focar no seu negócio.
           </p>
 
           <ul className="mt-7 space-y-3">

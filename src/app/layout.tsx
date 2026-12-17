@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import { Inter, Plus_Jakarta_Sans } from "next/font/google";
 import { SITE_URL, SITE_NAME } from "@/lib/site";
+import { WhatsAppConversion } from "@/components/sites/infinity-contabilidade/shared/WhatsAppConversion";
 import "./globals.css";
 
 const GOOGLE_ADS_TAG_ID = "AW-18465698711";
@@ -107,7 +108,10 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessJsonLd) }}
         />
       </head>
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        {children}
+        <WhatsAppConversion />
+      </body>
     </html>
   );
 }

@@ -174,13 +174,18 @@ export function ChannelsSection() {
           <Button
             size="lg"
             nativeButton={false}
-            render={<a href="#contato">Abrir CNPJ</a>}
+            render={
+              <a href="https://wa.me/5562991053454" target="_blank" rel="noopener noreferrer">
+                <MessageCircle className="size-4" />
+                Falar no WhatsApp
+              </a>
+            }
           />
           <Button
             size="lg"
             variant="outline"
             nativeButton={false}
-            render={<a href="#contato">Trazer CNPJ para a Infinity</a>}
+            render={<a href="#contato">Trazer minha empresa para a Infinity</a>}
           />
         </div>
       </Container>

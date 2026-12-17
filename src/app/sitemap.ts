@@ -4,8 +4,6 @@ import { SITE_URL } from "@/lib/site";
 const ROUTES = [
   "/",
   "/contabilidade-para-empresas",
-  "/abrir-empresa",
-  "/calculadora-de-custo-para-tirar-cnpj",
   "/calculadora-clt-pj",
   "/calculadora-reforma-tributaria",
 ];

@@ -3,8 +3,8 @@
 import { CheckCircle2, FileCheck2, Headphones, Repeat } from "lucide-react";
 import { ProcessTabs, type ProcessTab } from "../shared/ProcessTabs";
 
-// As etapas de abertura de empresa ficam em /abrir-empresa (ver
-// OpenCompanyProcess): a página inicial é destino de anúncios do Google Ads.
+// O site não divulga abertura de empresa: a política "Documentos e serviços do
+// governo" do Google Ads reprova os anúncios quando o domínio faz isso.
 const TABS: ProcessTab[] = [
   {
     id: "trocar",

@@ -19,10 +19,11 @@ const nextConfig: NextConfig = {
         destination: "https://www.infinitycontabilidade.net/:path*",
         permanent: true,
       },
-      // Página retirada do ar em 17/12/2026. O redirecionamento evita link
+      // Páginas retiradas do ar em 17/12/2026. O redirecionamento evita link
       // quebrado para quem já tinha o endereço.
       {
-        source: "/pericia-contabil",
+        source:
+          "/:page(pericia-contabil|abrir-empresa|calculadora-de-custo-para-tirar-cnpj)",
         destination: "/",
         permanent: false,
       },

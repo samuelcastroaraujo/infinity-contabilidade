@@ -10,7 +10,6 @@ import { CalculatorsMenu, CALCULATORS } from "./CalculatorsMenu";
 const NAV_LINKS_BEFORE = [
   { label: "Início", href: "/" },
   { label: "Serviços", href: "/#servicos" },
-  { label: "Novos negócios", href: "/abrir-empresa" },
 ];
 
 const NAV_LINKS_AFTER = [

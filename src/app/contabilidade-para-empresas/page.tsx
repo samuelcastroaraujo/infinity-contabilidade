@@ -31,7 +31,7 @@ export default function Page() {
       steps={{
         heading: "Quer trocar de contador?",
         items: [
-          { title: "Diagnóstico gratuito", description: "Avaliamos a situação fiscal atual da empresa." },
+          { title: "Conversa inicial", description: "Entendemos a situação atual da empresa e o que você precisa." },
           { title: "Migração assistida", description: "Cuidamos da transição com o seu contador anterior." },
           { title: "Rotina em dia", description: "A contabilidade passa a rodar com a nossa equipe, com suporte humano sempre que precisar." },
         ],

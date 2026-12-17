@@ -11,7 +11,7 @@ const TABS: ProcessTab[] = [
     label: "Trocar de contador",
     icon: Repeat,
     steps: [
-      { icon: Headphones, title: "Diagnóstico gratuito", description: "Avaliamos sua situação fiscal atual e identificamos oportunidades de economia." },
+      { icon: Headphones, title: "Conversa inicial", description: "Entendemos a situação atual da sua empresa e o que você precisa da contabilidade." },
       { icon: FileCheck2, title: "Migração assistida", description: "Cuidamos de toda a transição com seu contador anterior, sem burocracia para você." },
       { icon: CheckCircle2, title: "Pronto, é só continuar crescendo!", description: "Sua contabilidade passa a rodar 100% online, com suporte humano sempre que precisar." },
     ],

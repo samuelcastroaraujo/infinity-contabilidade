@@ -20,12 +20,12 @@ export default function Page() {
       cta="Pedir orçamento pelo WhatsApp"
       whatsappMessage="Olá! Vim pelo Google e quero um orçamento de laudo de financiamento."
       features={{
-        heading: "O que analisamos",
+        heading: "O que vem no laudo",
         items: [
-          { title: "Financiamento de veículos", description: "Taxa contratada, parcelas, tarifas e evolução do saldo." },
-          { title: "Financiamento de imóveis", description: "Sistema de amortização, índices de correção e encargos." },
-          { title: "Contratos de crédito", description: "Empréstimos e contratos bancários de pessoas e empresas." },
-          { title: "Apoio a advogados", description: "Parecer técnico e assistência em processos que exigem cálculo contábil." },
+          { title: "Juros", description: "Cálculo dos juros cobrados, comparado com a taxa do contrato." },
+          { title: "Encargos e tarifas", description: "Conferência dos valores cobrados além das parcelas." },
+          { title: "Evolução do saldo", description: "Parcelas pagas e saldo devedor ao longo do contrato." },
+          { title: "Conclusão técnica", description: "O resultado da análise, com a memória de cálculo." },
         ],
       }}
       steps={{
@@ -42,7 +42,6 @@ export default function Page() {
       }}
       faqs={[
         { q: "Quais documentos preciso enviar?", a: "O contrato completo e, se tiver, o extrato de evolução do financiamento e os comprovantes das parcelas pagas." },
-        { q: "O laudo serve para usar em processo?", a: "Ele pode ser apresentado como parecer técnico da parte. Quem decide a estratégia é o seu advogado, e a avaliação da prova cabe ao juiz." },
         { q: "Quanto tempo demora?", a: "Depende do tipo de contrato e dos documentos. O prazo vai junto com o orçamento." },
       ]}
     />

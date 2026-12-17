@@ -147,6 +147,14 @@ export function ContactForm() {
         {status === "sending" ? "Enviando..." : "Enviar mensagem"}
       </Button>
 
+      <p className="relative z-10 mt-3 text-sm text-white/85">
+        Usamos esses dados só para responder ao seu contato. Veja a{" "}
+        <a href="/politica-de-privacidade" className="text-white underline underline-offset-4">
+          Política de Privacidade
+        </a>
+        .
+      </p>
+
       {status === "error" && (
         <p className="relative z-10 mt-3 text-sm text-red-200">
           Não foi possível enviar agora. Tente novamente ou fale pelo WhatsApp.

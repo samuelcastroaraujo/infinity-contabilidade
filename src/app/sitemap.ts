@@ -6,6 +6,7 @@ const ROUTES = [
   "/contabilidade-para-empresas",
   "/calculadora-clt-pj",
   "/calculadora-reforma-tributaria",
+  "/politica-de-privacidade",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

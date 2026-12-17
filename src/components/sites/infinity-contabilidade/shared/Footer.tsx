@@ -143,6 +143,10 @@ export function Footer() {
 
       <Container className="relative mt-8 border-t border-white/15 pt-6 text-xs text-white/70">
         Infinity Contabilidade — CNPJ 38.488.614/0001-37 — © {new Date().getFullYear()} Todos os direitos reservados
+        {" — "}
+        <a href="/politica-de-privacidade" className="underline underline-offset-4 hover:text-white">
+          Política de Privacidade
+        </a>
       </Container>
     </footer>
   );

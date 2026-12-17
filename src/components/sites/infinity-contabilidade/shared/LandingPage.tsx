@@ -155,6 +155,11 @@ export function LandingPage({
           </p>
           <p>Contador responsável: Fábio Luiz, CRC/GO 17334. CNPJ 38.488.614/0001-37.</p>
           <p>Escritório privado de contabilidade. Não somos órgão público e não temos vínculo com o governo.</p>
+          <p>
+            <a href="/politica-de-privacidade" className="text-white underline underline-offset-4">
+              Política de Privacidade
+            </a>
+          </p>
         </Container>
       </footer>
     </>
